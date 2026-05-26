@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokedex AWS Cloud</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>☁️ Pokedex Distribuida</h1>
+        <p class="subtitulo">Consumiendo PokeAPI desde Amazon EC2</p>
+        
+        <div class="input-grupo">
+            <input type="text" id="pokemon-input" placeholder="Nombre o ID del Pokémon (ej. pikachu, 150)">
+            <button onclick="buscarPokemon()">Buscar</button>
+        </div>
+
+        <div id="resultado" class="oculto tarjeta-pokemon">
+            <img id="poke-img" src="" alt="Pokemon">
+            <h2 id="poke-nombre"></h2>
+            <div id="poke-tipos" class="tipos"></div>
+        </div>
+
+        <p id="mensaje-error" class="error oculto">❌ Pokémon no encontrado en la base de datos.</p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

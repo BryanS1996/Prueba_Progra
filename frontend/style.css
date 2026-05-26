@@ -1,0 +1,101 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #232f3e; /* Color oscuro oficial de AWS */
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.contenedor {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    border-top: 5px solid #ff9900; /* Naranja de AWS */
+}
+
+h1 { margin-bottom: 5px; color: #232f3e; }
+.subtitulo { color: #666; font-size: 0.9em; margin-bottom: 25px; }
+
+.input-grupo {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+button {
+    background-color: #ff9900;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+button:hover { background-color: #ec8e00; }
+
+.oculto { display: none !important; }
+
+.tarjeta-pokemon {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #f4f4f4;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    animation: aparecer 0.5s ease-in;
+}
+
+@keyframes aparecer {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+#poke-img {
+    width: 150px;
+    height: 150px;
+    filter: drop-shadow(0 5px 5px rgba(0,0,0,0.2));
+}
+
+#poke-nombre {
+    text-transform: capitalize;
+    margin: 10px 0;
+    color: #232f3e;
+    font-size: 24px;
+}
+
+.tipo {
+    display: inline-block;
+    padding: 6px 15px;
+    margin: 3px;
+    border-radius: 20px;
+    color: white;
+    font-size: 0.85em;
+    font-weight: bold;
+    background-color: #68a090;
+    text-transform: uppercase;
+}
+
+.error {
+    color: #d9534f;
+    margin-top: 15px;
+    font-weight: bold;
+    padding: 10px;
+    background-color: #fdf7f7;
+    border-radius: 6px;
+}
